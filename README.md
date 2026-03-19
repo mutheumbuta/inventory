@@ -1,0 +1,2 @@
+# inventory
+records for hardware
